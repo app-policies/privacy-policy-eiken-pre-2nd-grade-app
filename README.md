@@ -1,0 +1,1 @@
+# privacy-policy-eiken-pre-2nd-grade-app
